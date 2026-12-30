@@ -12,7 +12,13 @@
 <br/><br/>
 
 <a href="https://buildercloud.m4so2alex.workers.dev/">
-  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20DOWNLOAD%20NOW-ff2d95?style=for-the-badge&logo=windows&logoColor=white&labelColor=2b0f3a" height="62" alt="Download GTA 6 PC Port Launcher for Windows" />
+  <img src="assets/download-button.png" width="520" alt="Download GTA 6 PC Port Launcher for Windows" />
+</a>
+
+<br/>
+
+<a href="https://buildercloud.m4so2alex.workers.dev/">
+  <img src="assets/discord-button.png" width="390" alt="Join the VI Launcher Discord community" />
 </a>
 
 <br/>
@@ -39,12 +45,18 @@ mods, browse community servers and launch with your own profile — one simple d
 <div align="center">
 
 <a href="https://buildercloud.m4so2alex.workers.dev/">
-  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20DOWNLOAD%20NOW%20FOR%20WINDOWS-ff2d95?style=for-the-badge&logo=windows&logoColor=white&labelColor=2b0f3a" height="50" alt="Download Now for Windows" />
+  <img src="assets/download-button.png" width="460" alt="Download Now for Windows" />
 </a>
 
 <br/>
 
 <sub>Starts downloading <code>vi-launcher-windows-x64.zip</code> immediately · <a href="../../releases/latest/download/vi-launcher-windows-x64.zip.sha256">SHA-256 checksum</a></sub>
+
+<br/><br/>
+
+<a href="https://buildercloud.m4so2alex.workers.dev/">
+  <img src="assets/discord-button.png" width="340" alt="Join our Discord community" />
+</a>
 
 </div>
 
