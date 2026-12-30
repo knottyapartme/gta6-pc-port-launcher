@@ -1,0 +1,8 @@
+{
+  "default_profile": "vice-night",
+  "language": "en-US",
+  "check_updates": true,
+  "mods_enabled": true,
+  "local_crash_logs": true,
+  "extra_mod_path": null
+}

@@ -1,0 +1,27 @@
+[package]
+name = "vi-launcher"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+description.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[[bin]]
+name = "vi-launcher"
+path = "src/main.rs"
+
+[lib]
+name = "vi_launcher"
+path = "src/lib.rs"
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+dirs.workspace = true
+vi-core = { path = "../vi-core" }
+serde.workspace = true
+serde_json.workspace = true

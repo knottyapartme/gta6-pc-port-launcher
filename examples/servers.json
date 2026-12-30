@@ -1,0 +1,50 @@
+[
+  {
+    "name": "ViceMP Official #1",
+    "project": "ViceMP",
+    "address": "mp1.vicemp.example:30120",
+    "region": "eu",
+    "players": 41,
+    "max_players": 64,
+    "ping_ms": 24,
+    "tags": ["official", "freeroam"],
+    "requires_mods": false,
+    "locked": false
+  },
+  {
+    "name": "Vice Beach Freeroam",
+    "project": "ViceMP",
+    "address": "beach.vicemp.example:30120",
+    "region": "na",
+    "players": 27,
+    "max_players": 32,
+    "ping_ms": 61,
+    "tags": ["freeroam", "roleplay"],
+    "requires_mods": true,
+    "locked": false
+  },
+  {
+    "name": "Leonida Racing League",
+    "project": "ViceMP",
+    "address": "race.vicemp.example:30120",
+    "region": "eu",
+    "players": 9,
+    "max_players": 24,
+    "ping_ms": 19,
+    "tags": ["racing", "competitive"],
+    "requires_mods": true,
+    "locked": true
+  },
+  {
+    "name": "Port Gellhorn Roleplay",
+    "project": "LeonidaMP",
+    "address": "rp.leonidamp.example:30120",
+    "region": "sa",
+    "players": 3,
+    "max_players": 48,
+    "ping_ms": 88,
+    "tags": ["roleplay", "whitelist"],
+    "requires_mods": false,
+    "locked": false
+  }
+]

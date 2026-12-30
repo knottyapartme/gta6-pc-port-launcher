@@ -1,0 +1,11 @@
+{
+  "id": "keystone-loader",
+  "name": "Keystone Bridge",
+  "version": "1.4.2",
+  "author": "VI Launcher Contributors",
+  "description": "Core mod bridge that exposes a stable script/asset hook surface for community mods.",
+  "requires": [],
+  "conflicts": [],
+  "files": ["keystone.dll", "manifest.json"],
+  "priority": 100
+}

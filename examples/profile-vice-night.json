@@ -1,0 +1,12 @@
+{
+  "name": "vice-night",
+  "resolution": { "width": 2560, "height": 1440 },
+  "renderer": "vulkan",
+  "language": "en-US",
+  "fullscreen": true,
+  "vsync": true,
+  "fps_limit": 144,
+  "args": ["--skip-intro"],
+  "env": { "VI_STREAMING": "high" },
+  "mods": ["keystone-loader", "vice-weather", "neon-ui"]
+}

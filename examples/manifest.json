@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "vi.runtime",
+  "name": "VI Community Runtime",
+  "version": "1.0.0",
+  "channel": "stable",
+  "game_version": "1.0",
+  "target": "windows-x64",
+  "entrypoint": "VI.exe",
+  "metadata": {
+    "author": "VI Launcher Contributors",
+    "homepage": "https://github.com/vi-launcher/gta6-pc-port-launcher",
+    "license": "MIT",
+    "tags": ["community", "pc-port", "runtime", "mod-ready"]
+  },
+  "components": [
+    {
+      "id": "core",
+      "name": "Core Runtime",
+      "version": "1.0.0",
+      "kind": "core",
+      "description": "Bootstrap, asset loader and entrypoint.",
+      "requires": [],
+      "files": ["VI.exe", "data/core.pak"]
+    },
+    {
+      "id": "render",
+      "name": "Vice Renderer",
+      "version": "1.0.0",
+      "kind": "runtime",
+      "description": "DirectX 12 / Vulkan shader pipeline for the PC port.",
+      "requires": ["core"],
+      "files": ["shaders/vice.slang"]
+    },
+    {
+      "id": "mod-loader",
+      "name": "Keystone Mod Bridge",
+      "version": "1.4.2",
+      "kind": "mod_loader",
+      "description": "Loads verified community mods in dependency order.",
+      "requires": ["core"],
+      "files": ["mods/keystone.dll"]
+    },
+    {
+      "id": "audio",
+      "name": "Audio Bank Pack",
+      "version": "1.0.0",
+      "kind": "audio",
+      "description": "Optional high-bitrate ambience and radio banks.",
+      "requires": ["core"],
+      "files": ["audio/waves.pak"],
+      "optional": true
+    }
+  ],
+  "files": [
+    {
+      "path": "VI.exe",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "size": 2457600,
+      "component": "core",
+      "executable": true
+    },
+    {
+      "path": "data/core.pak",
+      "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "size": 48123904,
+      "component": "core"
+    },
+    {
+      "path": "shaders/vice.slang",
+      "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "size": 184320,
+      "component": "render"
+    },
+    {
+      "path": "mods/keystone.dll",
+      "sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "size": 491520,
+      "component": "mod-loader"
+    },
+    {
+      "path": "audio/waves.pak",
+      "sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "size": 612000000,
+      "component": "audio"
+    }
+  ]
+}
