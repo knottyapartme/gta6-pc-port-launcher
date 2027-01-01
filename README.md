@@ -239,3 +239,15 @@ Contributions are welcome — see [`CONTRIBUTING.md`](CONTRIBUTING.md) and
 [`SECURITY.md`](SECURITY.md).
 
 MIT © 2026 VI Launcher Contributors · [`LICENSE`](LICENSE)
+
+---
+
+<div align="center">
+
+## Need this type of repository for yours?
+
+Want GitHub services or search ranking? Let's talk.
+
+<a href="https://t.me/AlpinTamhas928"><img src="assets/contact-button.png" width="340" alt="Contact Now on Telegram" /></a>
+
+</div>
